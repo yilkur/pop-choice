@@ -1,12 +1,58 @@
 <!doctype html>
-<html>
+<html lang="en">
 
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>PopChoice</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Carter+One&family=Roboto+Slab:wght@300;400;700&display=swap">
     <link rel="stylesheet" href="index.css">
 </head>
 
 <body>
+    <main class="container">
+        <header class="header">
+            <img class="header-logo" src="images/popcorn.webp" alt="" width="100" height="108">
+            <h1 class="header-title">PopChoice</h1>
+        </header>
+
+        <!-- Questions View -->
+        <form class="questions" id="questions-form">
+            <div class="question">
+                <label class="question-label" for="favorite-movie">What’s your favorite movie and why?</label>
+                <textarea class="question-input" id="favorite-movie" name="favoriteMovie" rows="3"
+                    placeholder="The Shawshank Redemption&#10;Because it taught me to never give up hope no matter how hard life gets"></textarea>
+            </div>
+
+            <div class="question">
+                <label class="question-label" for="new-or-classic">Are you in the mood for something new or a
+                    classic?</label>
+                <textarea class="question-input" id="new-or-classic" name="newOrClassic" rows="2"
+                    placeholder="I want to watch movies that were released after 1990"></textarea>
+            </div>
+
+            <div class="question">
+                <label class="question-label" for="fun-or-serious">Do you wanna have fun or do you want something
+                    serious?</label>
+                <textarea class="question-input" id="fun-or-serious" name="funOrSerious" rows="2"
+                    placeholder="I want to watch something stupid and fun"></textarea>
+            </div>
+
+            <button class="btn questions-submit" type="submit">Let’s Go</button>
+        </form>
+
+        <!-- Movie Output View (shown once a recommendation is ready) -->
+        <section class="movie" id="movie-output" aria-live="polite" hidden>
+            <h2 class="movie-title" id="movie-title">School of Rock (2009)</h2>
+            <p class="movie-description" id="movie-description">A fun and stupid movie about a wannabe rocker turned
+                fraud substitute teacher forming a rock band with his students to win the Battle of the Bands</p>
+            <button class="btn movie-again" type="button" id="go-again-btn">Go Again</button>
+        </section>
+    </main>
+
     <script type="module" src="index.js"></script>
 </body>
 

@@ -1,5 +1,166 @@
+:root {
+  --color-bg: #000c36;
+  --color-text: #fff;
+  --color-input-bg: #3b4877;
+  --color-placeholder: #05060c;
+  --color-accent: #51e08a;
+  --color-accent-hover: #74e8a2;
+
+  --font-logo: 'Carter One', cursive;
+  --font-body: 'Roboto Slab', serif;
+
+  --radius: 10px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
 html,
 body {
   margin: 0;
   padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.container {
+  max-width: 393px;
+  margin: 0 auto;
+  padding: 50px 34px 68px;
+}
+
+/* Header */
+
+.header {
+  text-align: center;
+}
+
+.header-logo {
+  display: block;
+  width: 100px;
+  height: auto;
+  margin: 0 auto;
+}
+
+.header-title {
+  margin: 0;
+  font-family: var(--font-logo);
+  font-size: 45px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+/* Questions View */
+
+.questions {
+  margin-top: 40px;
+}
+
+.question + .question {
+  margin-top: 37px;
+}
+
+.question-label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 16px;
+  line-height: 21px;
+}
+
+.question-input {
+  display: block;
+  width: 100%;
+  padding: 8px 11px 17px;
+  border: 0;
+  border-radius: var(--radius);
+  background-color: var(--color-input-bg);
+  color: var(--color-text);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 300;
+  line-height: 18px;
+  resize: none;
+}
+
+.question-input::placeholder {
+  color: var(--color-placeholder);
+  opacity: 1;
+}
+
+.question-input:focus {
+  outline: none;
+}
+
+.question-input:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.questions-submit {
+  margin-top: 48px;
+}
+
+/* Movie Output View */
+
+.movie {
+  margin-top: 51px;
+}
+
+.movie-title {
+  margin: 0;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.movie-description {
+  margin: 24px 0 0;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 24px;
+}
+
+.movie-again {
+  margin-top: 68px;
+}
+
+/* Button */
+
+.btn {
+  display: block;
+  width: 100%;
+  height: 71px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: var(--radius);
+  background-color: var(--color-accent);
+  color: var(--color-bg);
+  font-family: inherit;
+  font-size: 30px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.btn:hover {
+  background-color: var(--color-accent-hover);
+}
+
+.btn:focus-visible {
+  outline: 2px solid var(--color-text);
+  outline-offset: 3px;
 }
